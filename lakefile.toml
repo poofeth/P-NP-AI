@@ -1,0 +1,10 @@
+name = "PnpAi"
+version = "0.1.0"
+defaultTargets = ["pnpai"]
+
+[[lean_lib]]
+name = "PnpAi"
+
+[[lean_exe]]
+name = "pnpai"
+root = "Main"
